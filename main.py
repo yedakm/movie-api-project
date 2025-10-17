@@ -2,7 +2,7 @@ from flask import Flask, jsonify
 import mysql.connector
 
 # ==== HARD-CODED SETTINGS (change here for your class) ====
-DB_HOST = "103.16.116.159"
+DB_HOST = "103.157.97.107"
 DB_PORT = 3306
 DB_USER = "devops"
 DB_PASSWORD = "ubaya"
